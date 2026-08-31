@@ -20,7 +20,7 @@
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:layout_marginTop="32dp"
-        android:text="Calculadora"
+        android:text="@string/calc_titulo"
         android:textSize="24sp"
         android:textStyle="bold"
         app:layout_constraintEnd_toEndOf="parent"
@@ -30,26 +30,24 @@
     <!-- ========================================================= -->
     <!-- 2. PRIMEIRO NÚMERO (Rótulo + Campo de Digitação)          -->
     <!-- ========================================================= -->
-    <!-- Rótulo informando o que digitar -->
     <TextView
         android:id="@+id/textView"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:layout_marginTop="32dp"
-        android:text="Digite o primeiro número"
+        android:text="@string/calc_label_num1"
         android:textSize="16sp"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toBottomOf="@id/titulo" />
 
-    <!-- Campo de entrada do 1º número: inputType define teclado numérico com decimais -->
     <EditText
         android:id="@+id/entrada1"
         android:layout_width="220dp"
         android:layout_height="wrap_content"
         android:layout_marginTop="8dp"
         android:ems="10"
-        android:hint="Ex: 10"
+        android:hint="@string/calc_hint_num1"
         android:inputType="numberDecimal|numberSigned"
         android:textAlignment="center"
         app:layout_constraintEnd_toEndOf="parent"
@@ -59,26 +57,24 @@
     <!-- ========================================================= -->
     <!-- 3. SEGUNDO NÚMERO (Rótulo + Campo de Digitação)           -->
     <!-- ========================================================= -->
-    <!-- Rótulo informando o que digitar -->
     <TextView
         android:id="@+id/textView2"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:layout_marginTop="24dp"
-        android:text="Digite o segundo número"
+        android:text="@string/calc_label_num2"
         android:textSize="16sp"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toBottomOf="@id/entrada1" />
 
-    <!-- Campo de entrada do 2º número -->
     <EditText
         android:id="@+id/entrada2"
         android:layout_width="220dp"
         android:layout_height="wrap_content"
         android:layout_marginTop="8dp"
         android:ems="10"
-        android:hint="Ex: 5"
+        android:hint="@string/calc_hint_num2"
         android:inputType="numberDecimal|numberSigned"
         android:textAlignment="center"
         app:layout_constraintEnd_toEndOf="parent"
@@ -87,7 +83,6 @@
 
     <!-- ========================================================= -->
     <!-- 4. BOTÕES DE OPERAÇÃO (+, -, x, /)                        -->
-    <!-- LinearLayout horizontal para colocar os 4 botões lado a lado -->
     <!-- ========================================================= -->
     <LinearLayout
         android:id="@+id/layoutBotoes"
@@ -99,40 +94,36 @@
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toBottomOf="@id/entrada2">
 
-        <!-- Botão de Somar -->
         <Button
             android:id="@+id/somar"
             android:layout_width="65dp"
             android:layout_height="wrap_content"
             android:layout_margin="4dp"
-            android:text="+"
+            android:text="@string/calc_btn_somar"
             android:textSize="18sp" />
 
-        <!-- Botão de Subtrair -->
         <Button
             android:id="@+id/subtrair"
             android:layout_width="65dp"
             android:layout_height="wrap_content"
             android:layout_margin="4dp"
-            android:text="-"
+            android:text="@string/calc_btn_subtrair"
             android:textSize="18sp" />
 
-        <!-- Botão de Multiplicar -->
         <Button
             android:id="@+id/multiplicar"
             android:layout_width="65dp"
             android:layout_height="wrap_content"
             android:layout_margin="4dp"
-            android:text="x"
+            android:text="@string/calc_btn_multiplicar"
             android:textSize="18sp" />
 
-        <!-- Botão de Dividir -->
         <Button
             android:id="@+id/dividir"
             android:layout_width="65dp"
             android:layout_height="wrap_content"
             android:layout_margin="4dp"
-            android:text="/"
+            android:text="@string/calc_btn_dividir"
             android:textSize="18sp" />
     </LinearLayout>
 
@@ -144,7 +135,7 @@
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:layout_marginTop="40dp"
-        android:text="Resultado: "
+        android:text="@string/calc_resultado_padrao"
         android:textSize="20sp"
         android:textStyle="bold"
         app:layout_constraintEnd_toEndOf="parent"

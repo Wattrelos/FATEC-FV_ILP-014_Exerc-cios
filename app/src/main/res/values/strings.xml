@@ -1,3 +1,17 @@
 <resources>
-    <string name="app_name">aula001</string>
+    <string name="app_name">Calculadora</string>
+    
+    <!-- Textos da Calculadora -->
+    <string name="calc_titulo">Calculadora</string>
+    <string name="calc_label_num1">Digite o primeiro número</string>
+    <string name="calc_label_num2">Digite o segundo número</string>
+    <string name="calc_hint_num1">Ex: 10</string>
+    <string name="calc_hint_num2">Ex: 5</string>
+    <string name="calc_resultado_padrao">Resultado: </string>
+    <string name="calc_erro_preenchimento">Por favor, digite os dois números!</string>
+    <string name="calc_erro_divisao_zero">Erro: Divisão por zero não é permitida!</string>
+    <string name="calc_btn_somar">+</string>
+    <string name="calc_btn_subtrair">-</string>
+    <string name="calc_btn_multiplicar">x</string>
+    <string name="calc_btn_dividir">/</string>
 </resources>
